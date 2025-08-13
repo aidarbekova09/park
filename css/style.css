@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background: url('../img/background.png') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 50, 0.5);
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 650px;
+    width: 90%;
+    color: white;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+    /*backdrop-filter: blur(5px);*/
+    animation: fadeIn 1.5s ease-out;
+}
+
+/* Text Styles */
+.top-text {
+    color: #FFD700;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.8rem;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: #FFCC66;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.features li {
+    background: rgba(255,255,255,0.1);
+    margin: 10px 0;
+    padding: 10px;
+    border-left: 4px solid #FFD700;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.features li:hover {
+    transform: translateX(5px);
+    background: rgba(255, 215, 0, 0.2);
+}
+
+.info {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 25px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #FFD700;
+    color: #003366;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.fade-in {animation: fadeIn 1s ease-in-out;}
+
+@keyframes slideUp {
+    from {transform: translateY(30px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+.slide-up {animation: slideUp 1s ease-out;}
+
+@keyframes slideLeft {
+    from {transform: translateX(-40px); opacity: 0;}
+    to {transform: translateX(0); opacity: 1;}
+}
+
+.slide-left {animation: slideLeft 1s ease-out;}
+
+@keyframes zoomIn {
+    from {transform: scale(0.5); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+
+.zoom-in {animation: zoomIn 0.8s ease-out;}
+
+.glow {
+    /*text-shadow: 0 0 5px #FFD700, 0 0 15px #FFD700, 0 0 25px #FFD700;*/
+}
+
+/* Delay classes */
+.delay-1 {animation-delay: 0.2s;}
+.delay-2 {animation-delay: 0.4s;}
+.delay-3 {animation-delay: 0.6s;}
+.delay-4 {animation-delay: 0.8s;}
+.delay-5 {animation-delay: 1s;}
